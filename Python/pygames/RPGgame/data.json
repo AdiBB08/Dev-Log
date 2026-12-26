@@ -1,0 +1,27 @@
+{
+    "Money": 0,
+    "plevel": 1,
+    "inventory": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "camera_x": 415,
+    "camera_y": 575,
+    "player_x": 520,
+    "player_y": 320,
+    "player_tile1": 1,
+    "player_tile2": 1
+}

@@ -1,0 +1,27 @@
+# main.py
+import save_manager as sm
+
+def game_loop():
+    # 1. Load existing data at the very start of the game
+    sm.load_game_data()
+    
+    # Access the live data directly using the module prefix
+    print(f"Welcome back! Current Money: {sm.live_game_data['Money']}")
+    print(f"Current Player Level: {sm.live_game_data['plevel']}")
+
+    # 2. Simulate gameplay changes
+    print("\n--- Playing Game ---")
+    new_money_amount = sm.live_game_data["Money"] + 150
+    new_level = 2
+    
+    # 3. Update and automatically save specific keys
+    sm.update_game_data("Money", new_money_amount)
+    sm.update_game_data("plevel", new_level)
+    
+    # 4. Modify data directly and trigger a manual save
+    sm.live_game_data["inventory"][0] = 1  # Give player an item
+    sm.live_game_data["camera_x"] = 100
+    sm.save_game() # Manual save trigger
+
+if __name__ == "__main__":
+    game_loop()
